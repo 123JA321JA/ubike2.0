@@ -96,7 +96,7 @@
 
             <!-- 站點明細表 -->
             <Border Grid.Column="1" Background="White" CornerRadius="8" Padding="12">
-                <Grid>
+                <Grid> 
                     <Grid.RowDefinitions>
                         <RowDefinition Height="Auto"/>
                         <RowDefinition Height="*"/>
